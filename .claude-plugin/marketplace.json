@@ -1,0 +1,21 @@
+{
+  "name": "prompt-writer",
+  "owner": {
+    "name": "taradepan"
+  },
+  "metadata": {
+    "description": "Write, review, and improve prompts for any LLM",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "prompt-writer",
+      "description": "Write, review, and improve prompts for any LLM — Claude, GPT, Gemini, Llama, DeepSeek, Mistral, Cohere, Qwen, Grok, Nova",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/prompt-writer"
+      ]
+    }
+  ]
+}
